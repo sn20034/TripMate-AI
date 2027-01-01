@@ -1,7 +1,21 @@
-# Environments
-.venv
+# Python environments
+.venv/
 env/
 venv/
 ENV/
-env.bak/
-venv.bak/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Git
+.git/
+.gitignore
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local files
+*.log
